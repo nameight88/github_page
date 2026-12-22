@@ -14,10 +14,10 @@ minimal_mistakes_skin: "default" # "air", "aqua", "contrast", "dark", "dirt", "n
 
 # Site Settings
 locale: "ko-KR"
-title: "Nam David Devlog"
+title: "Dawit Nam Devlog"
 title_separator: "-"
 subtitle: "나의 개발을 기록하는 블로그"
-name: "Nam David"
+name: "Dawit Nam"
 description: "개발 경험과 학습을 공유하는 블로그"
 url: "https://nameight88.github.io"
 baseurl: "/github_page"
@@ -83,7 +83,7 @@ defaults:
         nav: "study-categories"
 # Author 설정
 author:
-  name: "Nam David"
+  name: "Dawit Nam"
   avatar: "/assets/images/profile.png" # 프로필 이미지 경로
   bio: "개발을 기록하는 블로그"
   location: "Seoul, Korea"
